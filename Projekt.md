@@ -4,7 +4,7 @@ Leht võiks sisaldada vastavat infot: häid söögikohti (mis sobivad tudengi ra
 
 
 # **Kes on tiimiliikmed?**
-* 1. Maria Anett Kaha
+* Maria Anett Kaha
 * Ketly  Iouriev
 * Karolina Noorma
 
