@@ -10,5 +10,5 @@ Leht sisaldab vastavat infot: häid söögikohti, spordivõimalusi, kultuurielam
 * Karolina Noorma
 
 # **Milline on tiimisisene tööjaotus?**
-Tiimisiseselt oli igal ühel hallata üks vaheleht, millega kaasnes põhiline tööprotsess. Vajadusel täiendasid kõik üksteise vahelehti. Alguses tegime valmis vahelehed ja siis hakkas Ketly täiendama esilehte. Probleemidele saime kiiresti lahenduse tänu Zoomi koosolekutele. 
+Tiimisiseselt oli igal ühel hallata üks vaheleht, millega kaasnes põhiline tööprotsess. Lehed jaotusid vastavalt: Maria - Söögi- ja joogikohad, Karolina - Akadeemiline info, Ketly - Sport ja kultuur. Vajadusel täiendasid kõik üksteise vahelehti ja aitasid troubleshootida üksteise probleeme. Alguses tegime valmis vahelehed ja siis hakkas Ketly täiendama esilehte. Ketly tegi lisaks ka headerit ja footerit. Probleemidele saime kiiresti lahenduse tänu Zoomi koosolekutele ja töösessioonidele koolis. 
 
